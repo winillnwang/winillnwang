@@ -1,8 +1,8 @@
 # Python Developer Portfolio
 
-**Python Backend Development · Data Analytics & Business Intelligence**
+**Python Backend Development · Enterprise Application Systems**
 
-職訓局 Python 程式設計課程第二名結訓，專注於 Python 後端開發、企業應用系統、資料工程與資料分析。以 PostgreSQL 為主要開發資料庫，重視業務邏輯、資料一致性、程式碼品質與自動化測試。
+職訓局 Python 程式設計課程第二名結訓，專注於 Python 後端開發、REST API 與企業應用系統，具備資料分析實作經驗。以 PostgreSQL 為主要開發資料庫，重視業務邏輯、資料一致性、程式碼品質與自動化測試。
 
 目前積極尋找 Python 工程師、後端工程師及企業系統開發相關職缺。
 
@@ -20,7 +20,7 @@
 
 ## Projects｜精選作品
 
-### 01｜Python 後端與企業應用系統
+### Python 後端與企業應用系統
 
 #### [Enterprise IT Service Desk Platform](https://github.com/winillnwang/Enterprise-IT-Service-Desk-Platform-PostgreSQL)
 
@@ -38,34 +38,19 @@
 
 **其他版本：** [MySQL / Docker 版本](https://github.com/winillnwang/Enterprise-IT-Service-Desk-Platform)
 
-### 02｜Python 資料分析與 BI
+## Previous Projects｜過往實作紀錄
 
-#### [US Stock Intelligence & BI Platform](https://github.com/winillnwang/us-stock-intelligence-platform)
-
-美股投資分析與商業智慧平台｜**開發中**
-
-目前的資料分析與 BI 主力作品，目標是整合金融資料擷取、ETL、PostgreSQL、分析引擎、REST API 與互動式儀表板。
-
-**現有基礎：** Django 模組化專案、股票與歷史行情資料模型、資料庫 Migration、Admin 管理與資料初始化指令。
-
-**後續開發方向：**
-
-- 金融資料 API 串接、ETL 與資料品質驗證。
-- Pandas／NumPy 金融指標、投資績效與風險分析。
-- REST API、Apache ECharts 與互動式 BI Dashboard。
-- JWT、自動化測試、Docker 與 GitHub Actions CI。
-
-**技術導覽：** [資料模型](https://github.com/winillnwang/us-stock-intelligence-platform/blob/main/apps/stocks/models.py) · [開發路線圖與專案說明](https://github.com/winillnwang/us-stock-intelligence-platform/blob/main/README.md)
+- [US Stock Intelligence & BI Platform](https://github.com/winillnwang/us-stock-intelligence-platform) — 美股資料分析與 BI 平台，已停止目前開發（未完成），保留既有資料模型與 Django 專案建置紀錄。
 
 ## Currently Learning｜持續精進
 
 - Python 核心語法、物件導向與工程實務
 - Django / DRF 後端架構、API 設計與測試
 - PostgreSQL、SQL 查詢及資料庫設計
-- ETL、Pandas、資料視覺化與 BI
+- 後端業務邏輯、資料庫交易與自動化測試
 
 ## Career Focus｜職涯方向
 
-Python 後端工程師｜企業應用系統開發｜資料分析與 BI
+Python 後端工程師｜Python 工程師｜企業應用系統開發
 
 開發環境：VS Code · Windows · CMD · PostgreSQL
