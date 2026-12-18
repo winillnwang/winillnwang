@@ -1,112 +1,71 @@
-# Backend Developer Portfolio
+# Python Developer Portfolio
 
-**Java Enterprise Systems | Python Data Analytics & BI**
+**Python Backend Development · Data Analytics & Business Intelligence**
 
-## About Me｜關於我
+職訓局 Python 程式設計課程第二名結訓，專注於 Python 後端開發、企業應用系統、資料工程與資料分析。以 PostgreSQL 為主要開發資料庫，重視業務邏輯、資料一致性、程式碼品質與自動化測試。
 
-- 職訓局 Python 程式設計課程第二名結訓
-- 專注於後端工程與企業應用系統開發
-- 持續精進 Java、Spring Boot 與 PostgreSQL
-- 重視 Clean Code、系統架構、資料一致性及自動化測試
-
----
+目前積極尋找 Python 工程師、後端工程師及企業系統開發相關職缺。
 
 ## Technical Skills｜技術能力
 
-### Backend Development
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
-![Django](https://img.shields.io/badge/Django-092E20?style=flat-square&logo=django&logoColor=white)
-![REST API](https://img.shields.io/badge/REST_API-005571?style=flat-square)
+| 領域 | 專案實作技術 |
+|---|---|
+| 後端開發 | Python · Django · Django REST Framework · REST API |
+| 資料庫 | PostgreSQL · MySQL · SQL · Django ORM · Database Transaction |
+| 資料分析 | Pandas · NumPy · ETL · Data Quality |
+| 系統設計 | Service Layer · Workflow · JWT · RBAC |
+| 軟體品質 | Pytest · Logging · Exception Handling |
+| 工程工具 | Git · GitHub Actions CI · Docker |
+| API 文件 | OpenAPI · Swagger |
 
-### Database
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
-![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
+## Projects｜精選作品
 
-### Data Analytics
-![Pandas](https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas&logoColor=white)
-![NumPy](https://img.shields.io/badge/NumPy-013243?style=flat-square&logo=numpy&logoColor=white)
+### 01｜Python 後端與企業應用系統
 
-### Engineering Tools
-![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
-![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white)
+#### [Enterprise IT Service Desk Platform](https://github.com/winillnwang/Enterprise-IT-Service-Desk-Platform-PostgreSQL)
 
----
+企業 IT 維運暨工單管理平台｜**核心功能已完成**
 
-## 01. Java — ERP Enterprise Systems
+以 Django REST Framework 模擬企業 MIS／Helpdesk 維運流程，整合工單、資產、使用者、部門管理與統計報表。
 
-企業應用系統與 ERP 後端開發
+- 四種使用者角色與 JWT／RBAC 權限控管。
+- 五階段工單生命週期、Service Layer 業務規則驗證與異動紀錄。
+- 透過資料庫交易確保工單更新與歷程紀錄一致。
+- 完成 MySQL 至 PostgreSQL 的資料庫後端轉換與功能驗證。
+- README 記錄 52 個 Pytest 自動化測試通過，並建立 GitHub Actions CI。
 
-| Project | Description | Status |
-|---|---|---|
-| ERP Procurement & Inventory | 採購與庫存管理系統 | Planned |
-| ERP Sales & Order Management | 銷售與訂單管理系統 | Planned |
-| ERP Manufacturing & MRP | 生產計畫與物料需求管理系統 | Planned |
+**技術導覽：** [系統架構](https://github.com/winillnwang/Enterprise-IT-Service-Desk-Platform-PostgreSQL/blob/main/docs/architecture.md) · [業務邏輯](https://github.com/winillnwang/Enterprise-IT-Service-Desk-Platform-PostgreSQL/blob/main/tickets/services.py) · [權限控制](https://github.com/winillnwang/Enterprise-IT-Service-Desk-Platform-PostgreSQL/blob/main/tickets/permissions.py) · [自動化測試](https://github.com/winillnwang/Enterprise-IT-Service-Desk-Platform-PostgreSQL/tree/main/tickets/tests) · [CI](https://github.com/winillnwang/Enterprise-IT-Service-Desk-Platform-PostgreSQL/actions)
 
-**Planned Tech Stack**
+**其他版本：** [MySQL / Docker 版本](https://github.com/winillnwang/Enterprise-IT-Service-Desk-Platform)
 
-Java / Spring Boot / Spring Data JPA / PostgreSQL / Spring Security / JUnit / Docker
+### 02｜Python 資料分析與 BI
 
----
+#### [US Stock Intelligence & BI Platform](https://github.com/winillnwang/us-stock-intelligence-platform)
 
-## 02. Python — Data Analytics & BI
+美股投資分析與商業智慧平台｜**開發中**
 
-企業資料分析與商業智慧
+目前的資料分析與 BI 主力作品，目標是整合金融資料擷取、ETL、PostgreSQL、分析引擎、REST API 與互動式儀表板。
 
-| Project | Description | Status |
-|---|---|---|
-| Enterprise Business Intelligence Platform | 企業營運資料分析與 BI 平台 | Planned |
+**現有基礎：** Django 模組化專案、股票與歷史行情資料模型、資料庫 Migration、Admin 管理與資料初始化指令。
 
-**Planned Tech Stack**
+**後續開發方向：**
 
-Python / Pandas / NumPy / PostgreSQL / ETL / Data Warehouse / Power BI
+- 金融資料 API 串接、ETL 與資料品質驗證。
+- Pandas／NumPy 金融指標、投資績效與風險分析。
+- REST API、Apache ECharts 與互動式 BI Dashboard。
+- JWT、自動化測試、Docker 與 GitHub Actions CI。
 
----
+**技術導覽：** [資料模型](https://github.com/winillnwang/us-stock-intelligence-platform/blob/main/apps/stocks/models.py) · [開發路線圖與專案說明](https://github.com/winillnwang/us-stock-intelligence-platform/blob/main/README.md)
 
-## 03. Previous Projects｜既有作品
+## Currently Learning｜持續精進
 
-### Enterprise IT Service Desk Platform
-
-企業 IT 維運暨工單管理平台
-
-- JWT Authentication
-- RBAC Permission Control
-- Ticket Workflow Management
-- Database Transaction
-- Asset Management
-- 52 Automated Tests
-- GitHub Actions CI
-
-[PostgreSQL Version](https://github.com/winillnwang/Enterprise-IT-Service-Desk-Platform-PostgreSQL) |
-[MySQL Version](https://github.com/winillnwang/Enterprise-IT-Service-Desk-Platform)
-
-### US Stock Intelligence Platform
-
-美股資料分析與投資資訊平台
-
-- External API Integration
-- ETL Data Pipeline
-- Data Quality Validation
-- Financial Data Analytics
-- REST API & JWT
-- Docker & GitHub Actions
-
-[View Repository](https://github.com/winillnwang/US-Stock-Intelligence-Platform)
-
----
-
-## 04. Currently Learning｜目前學習方向
-
-- Java Core & OOP
-- Spring Boot
-- Enterprise Application Architecture
-- ERP Business Logic
-- Data Warehouse & Business Intelligence
-
----
+- Python 核心語法、物件導向與工程實務
+- Django / DRF 後端架構、API 設計與測試
+- PostgreSQL、SQL 查詢及資料庫設計
+- ETL、Pandas、資料視覺化與 BI
 
 ## Career Focus｜職涯方向
 
-- Backend Development
-- ERP / Enterprise Application Development
-- Data Analytics & Business Intelligence
+Python 後端工程師｜企業應用系統開發｜資料分析與 BI
+
+開發環境：VS Code · Windows · CMD · PostgreSQL
