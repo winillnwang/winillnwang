@@ -38,10 +38,6 @@
 
 **其他版本：** [MySQL / Docker 版本](https://github.com/winillnwang/Enterprise-IT-Service-Desk-Platform)
 
-## Previous Projects｜過往實作紀錄
-
-- [US Stock Intelligence & BI Platform](https://github.com/winillnwang/us-stock-intelligence-platform) — 美股資料分析與 BI 平台，已停止目前開發（未完成），保留既有資料模型與 Django 專案建置紀錄。
-
 ## Currently Learning｜持續精進
 
 - Python 核心語法、物件導向與工程實務
