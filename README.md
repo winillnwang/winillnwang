@@ -6,6 +6,23 @@
 
 ---
 
+## ERP｜企業營運管理平台
+
+> [!NOTE]
+> **[開啟 ERP 專案 ↗](https://github.com/winillnwang/erp-inventory)**
+
+**已完成 · 採購與銷售 · 庫存與製造 · 帳款與總帳**
+
+以零售組裝商為案例，從原料採購與收貨一路走到製令完工、成品出貨和財務入帳。庫存異動與傳票都能回查來源單據。
+
+- **庫存一致性**採用 PostgreSQL 交易與資料列鎖定，讓同時出貨的單據依最新庫存判斷，多品項過帳失敗時一併回滾。
+- **製造與成本追溯**在製令保存建單時的 BOM 用量快照，完工時同步過帳領料、成品入庫與標準成本結轉。
+- **財務對帳**串接應收、應付、收付款與總帳，可核對存貨及帳款控制科目。
+
+**[10 分鐘面試展示](https://github.com/winillnwang/erp-inventory/blob/main/docs/demo.md)** · [架構與資料模型](https://github.com/winillnwang/erp-inventory/blob/main/docs/architecture.md) · [測試與 CI](https://github.com/winillnwang/erp-inventory/actions)
+
+---
+
 ## Flowdesk｜企業電子簽核平台
 
 > [!NOTE]
@@ -64,10 +81,6 @@
 | 資料準備 | 用 Pandas 清理交易資料，檢查缺值、重複訂單與退貨紀錄，再匯入 PostgreSQL |
 | 資料建模與分析 | 串接交易、商品與日期資料，定義淨營收、毛利與毛利率，讓 SQL 查詢與報表口徑一致 |
 | BI 與成果 | 用 Power BI 製作可依期間、品類與通路篩選的儀表板。交付資料處理程式、SQL、指標說明與分析摘要 |
-
-### 後續規劃｜ERP 進銷存管理平台
-
-以採購、驗收入庫、庫存預留及訂單出貨為主線，研究多人同時操作時如何維持庫存數量與單據狀態的一致性。
 
 ## 關於我
 
