@@ -1,8 +1,10 @@
-# Winilln Wang · Python 後端開發
+# Winilln Wang｜Python 後端與企業系統開發
 
 **Django · REST API · PostgreSQL · 企業流程系統**
 
-以 Python 開發企業應用，重視 API 設計、資料一致性與自動化測試。
+專注於企業系統的 API、資料模型與業務流程。作品涵蓋採購到財務入帳、電子簽核，以及 IT 工單管理，並透過交易、權限檢查與自動化測試，驗證資料在多角色操作下仍能正確更新與追溯。
+
+**作品導覽**　[ERP 營運管理](#erp企業營運管理平台) · [Flowdesk 電子簽核](#flowdesk企業電子簽核平台) · [IT 工單與資產管理](#enterprise-it-service-deskit-工單與資產管理)
 
 ---
 
@@ -13,13 +15,24 @@
 
 **已完成 · 採購與銷售 · 庫存與製造 · 帳款與總帳**
 
-以零售組裝商為案例，從原料採購與收貨一路走到製令完工、成品出貨和財務入帳。庫存異動與傳票都能回查來源單據。
+以零售組裝商為案例，串接**採購收貨 → 製令完工 → 銷售出貨 → 帳款與總帳**。使用者可從工作台回查庫存異動及傳票的來源單據。
 
 - **庫存一致性**採用 PostgreSQL 交易與資料列鎖定，讓同時出貨的單據依最新庫存判斷，多品項過帳失敗時一併回滾。
 - **製造與成本追溯**在製令保存建單時的 BOM 用量快照，完工時同步過帳領料、成品入庫與標準成本結轉。
 - **財務對帳**串接應收、應付、收付款與總帳，可核對存貨及帳款控制科目。
 
+在**展示案例**中，採購請款 530 元並支付 300 元後，應付餘額為 230 元。銷售請款 425 元，折讓 85 元、收款 200 元後，應收餘額為 140 元。兩筆結果都可逐筆核對單據與傳票。
+
+**技術**　Django Templates、Django REST Framework、PostgreSQL、pytest、GitHub Actions
+
 **[10 分鐘面試展示](https://github.com/winillnwang/erp-inventory/blob/main/docs/demo.md)** · [架構與資料模型](https://github.com/winillnwang/erp-inventory/blob/main/docs/architecture.md) · [測試與 CI](https://github.com/winillnwang/erp-inventory/actions)
+
+<details>
+<summary>查看 ERP 營運總覽畫面</summary>
+
+![ERP 營運總覽，顯示採購與銷售待辦、製令、庫存警示及應收應付](https://raw.githubusercontent.com/winillnwang/erp-inventory/main/docs/screenshots/dashboard.png)
+
+</details>
 
 ---
 
@@ -28,13 +41,15 @@
 > [!NOTE]
 > **[開啟 Flowdesk 專案 ↗](https://github.com/winillnwang/Enterprise-BPM-Workflow-Platform)**
 
-**動態表單 · 條件式簽核 · 員工與管理前台**
+**第一版已完成 · 動態表單 · 條件式簽核 · 員工與管理前台**
 
-集中處理請假、採購與報銷。以採購單為例，金額達到 50,000 時，系統會在送財務前加上部門主管簽核。
+集中處理請假、採購與報銷。員工在前台送件並查詢進度，管理者可調整表單欄位與簽核規則。展示使用同一張採購單比較兩條路徑。金額達到 50,000 時，系統會在送財務前加上部門主管簽核。
 
 - **流程設計**：表單與流程分開管理並保留版本。送件時選定本次路徑；退回重送後仍可查閱先前的任務與簽核意見。
 - **資料一致性**：使用 PostgreSQL 交易與資料列鎖定處理簽核，避免同一任務被重複決策。
 - **驗證結果**：員工與管理前台已整合，第一版通過 50 項測試與 GitHub Actions CI。現階段可在本機試用，正式環境尚待驗收。
+
+**技術**　Django Templates、原生 JavaScript、Django REST Framework、PostgreSQL、Docker Compose
 
 **[5 分鐘操作展示](https://github.com/winillnwang/Enterprise-BPM-Workflow-Platform/blob/main/docs/DEMO.md)** · [簽核引擎](https://github.com/winillnwang/Enterprise-BPM-Workflow-Platform/blob/main/apps/bpm/services.py) · [API 文件](https://github.com/winillnwang/Enterprise-BPM-Workflow-Platform/blob/main/docs/API.md) · [CI 紀錄](https://github.com/winillnwang/Enterprise-BPM-Workflow-Platform/actions/runs/51586444843)
 
@@ -45,25 +60,27 @@
 > [!NOTE]
 > **[開啟 IT Service Desk 專案 ↗](https://github.com/winillnwang/Enterprise-IT-Service-Desk-Platform-PostgreSQL)**
 
-**工單生命週期 · 角色權限 · PostgreSQL 遷移**
+**核心功能已完成 · 工單生命週期 · 角色權限 · PostgreSQL 遷移**
 
 整合企業 IT 工單、資產、部門與統計報表。四種角色依權限處理工單，系統保留狀態異動以供查閱。
 
 - **業務規則**：由 Service Layer 驗證工單狀態轉換，以資料庫交易同步保存工單狀態與處理歷程。
 - **資料庫遷移**：保留 MySQL 版本，並完成 PostgreSQL 版本與功能驗證。
 
-[系統架構](https://github.com/winillnwang/Enterprise-IT-Service-Desk-Platform-PostgreSQL/blob/main/docs/architecture.md) · [自動化測試](https://github.com/winillnwang/Enterprise-IT-Service-Desk-Platform-PostgreSQL/tree/main/tickets/tests) · [MySQL 版本](https://github.com/winillnwang/Enterprise-IT-Service-Desk-Platform)
+**技術**　Django REST Framework、JWT、PostgreSQL、pytest、GitHub Actions
+
+[系統架構](https://github.com/winillnwang/Enterprise-IT-Service-Desk-Platform-PostgreSQL/blob/main/docs/architecture.md) · [工單服務程式](https://github.com/winillnwang/Enterprise-IT-Service-Desk-Platform-PostgreSQL/blob/main/tickets/services.py) · [自動化測試](https://github.com/winillnwang/Enterprise-IT-Service-Desk-Platform-PostgreSQL/tree/main/tickets/tests) · [MySQL 版本](https://github.com/winillnwang/Enterprise-IT-Service-Desk-Platform)
 
 ---
 
 ## 技術能力
 
-| 領域 | 專案實作 |
+| 領域 | 技術與實作重點 |
 | --- | --- |
-| 後端與 API | Python、Django、Django REST Framework、REST API、OpenAPI、Swagger |
-| 資料庫 | PostgreSQL、MySQL、SQL、Django ORM、資料庫交易 |
-| 流程與權限 | Service Layer、狀態轉換、條件分支、角色權限（RBAC）、JWT |
-| 測試與交付 | pytest、Git、GitHub Actions、Docker |
+| 後端與 API | 使用 Python、Django REST Framework 與 OpenAPI 定義 API，將核心業務規則放在服務層 |
+| 資料庫 | 使用 PostgreSQL、MySQL 及 Django ORM，以交易與資料列鎖定處理庫存異動和同時簽核 |
+| 流程與權限 | 設計單據狀態轉換、條件分支、角色權限（RBAC）、JWT 與操作歷程 |
+| 測試與交付 | 使用 pytest 驗證權限、併發與跨模組流程，透過 GitHub Actions 執行 CI，以 Docker 提供本機展示環境 |
 | 資料處理經驗 | Pandas、NumPy、ETL、資料品質檢查 |
 
 ---
@@ -74,7 +91,7 @@
 
 **規劃中 · Python／Pandas · SQL／PostgreSQL · Power BI**
 
-以零售交易資料分析營收與毛利，回答兩個營運問題：哪些商品或通路帶動成長？營收上升時，是否也帶來更多毛利？
+以零售交易資料回答兩個營運問題。哪些商品或通路帶動成長？營收上升時，毛利是否也跟著增加？計畫以 SQL 查詢核對 Power BI 指標，讓讀者能從報表數字回查資料來源與計算規則。
 
 | 階段 | 預計實作 |
 | --- | --- |
