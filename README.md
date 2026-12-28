@@ -11,7 +11,7 @@
 ## 工業量測與品質分析｜Power BI
 
 > [!NOTE]
-> **[開啟工業量測與 Power BI 專案 ↗](https://github.com/winillnwang/Industrial-Measurement-BI-Platform)**（私有儲存庫，需存取權限）
+> **[開啟工業量測與 Power BI 專案 ↗](https://github.com/winillnwang/Industrial-Measurement-BI-Platform)**
 
 **已完成本機展示 · ETL · 統計製程管制（SPC）· Power BI**
 
