@@ -1,10 +1,24 @@
-# Winilln Wang｜Python 後端與企業系統開發
+# Winilln Wang｜Python 後端開發與資料分析
 
-**Django · REST API · PostgreSQL · 企業流程系統**
+**Django · REST API · PostgreSQL · Pandas · Power BI**
 
-專注於企業系統的 API、資料模型與業務流程。作品涵蓋採購到財務入帳、電子簽核，以及 IT 工單管理，並透過交易、權限檢查與自動化測試，驗證資料在多角色操作下仍能正確更新與追溯。
+以 Python 開發企業系統，也從資料匯入、品質驗證到視覺化完成分析流程。作品涵蓋 ERP、電子簽核與 IT 工單管理，以及將工業量測讀值轉為合格率、製程管制圖和 Power BI 報表的分析平台。
 
-**作品導覽**　[ERP 營運管理](#erp企業營運管理平台) · [Flowdesk 電子簽核](#flowdesk企業電子簽核平台) · [IT 工單與資產管理](#enterprise-it-service-deskit-工單與資產管理)
+**作品導覽**　[工業量測與品質分析](#工業量測與品質分析power-bi) · [ERP 營運管理](#erp企業營運管理平台) · [Flowdesk 電子簽核](#flowdesk企業電子簽核平台) · [IT 工單與資產管理](#enterprise-it-service-deskit-工單與資產管理)
+
+---
+
+## 工業量測與品質分析｜Power BI
+
+**已完成本機展示 · ETL · 統計製程管制（SPC）· Power BI**
+
+使用模擬量測資料，從匯入、清理到報表追查設備與量測項目的品質差異。透過 PostgreSQL 保存讀值、規格快照與匯入紀錄，讓分析結果可以回查原始量測和判定依據。
+
+- **資料品質**　匯入 CSV、Excel 與 HTTPS JSON，檢查設備、單位、欄位與重複紀錄，並保留拒絕原因。
+- **統計分析**　以 Pandas、NumPy 和 SciPy 計算分組統計及初步常態性檢查。依設備、產品與量測項目查看 I-MR 管制圖及 Cp、Cpk。
+- **BI 報表**　在 Power BI 製作「品質總覽」和「ETL 匯入品質」兩頁。實測內建資料共 **3,363 筆量測，合格率 97.06%**。篩選設備 EQ-001 後顯示 **673 筆**，另以獨立 CSV 驗證重新整理。
+
+**技術**　Python、Pandas、NumPy、SciPy、Django、PostgreSQL、Power BI、DAX
 
 ---
 
@@ -81,13 +95,11 @@
 | 資料庫 | 使用 PostgreSQL、MySQL 及 Django ORM，以交易與資料列鎖定處理庫存異動和同時簽核 |
 | 流程與權限 | 設計單據狀態轉換、條件分支、角色權限（RBAC）、JWT 與操作歷程 |
 | 測試與交付 | 使用 pytest 驗證權限、併發與跨模組流程，透過 GitHub Actions 執行 CI，以 Docker 提供本機展示環境 |
-| 資料處理經驗 | Pandas、NumPy、ETL、資料品質檢查 |
+| 資料分析與 BI | 使用 Pandas、NumPy、SciPy 與 SQL 進行 ETL、資料品質檢查與分組統計，並以 Power BI、DAX 呈現品質指標 |
 
 ---
 
-## 下一個專案｜資料分析＋BI
-
-### 銷售與獲利分析儀表板
+## 後續規劃｜銷售與獲利分析儀表板
 
 **規劃中 · Python／Pandas · SQL／PostgreSQL · Power BI**
 
