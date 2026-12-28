@@ -10,6 +10,9 @@
 
 ## 工業量測與品質分析｜Power BI
 
+> [!NOTE]
+> **[開啟工業量測與 Power BI 專案 ↗](https://github.com/winillnwang/Industrial-Measurement-BI-Platform)**（私有儲存庫，需存取權限）
+
 **已完成本機展示 · ETL · 統計製程管制（SPC）· Power BI**
 
 使用模擬量測資料，從匯入、清理到報表追查設備與量測項目的品質差異。透過 PostgreSQL 保存讀值、規格快照與匯入紀錄，讓分析結果可以回查原始量測和判定依據。
